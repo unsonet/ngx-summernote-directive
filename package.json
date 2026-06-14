@@ -1,0 +1,15 @@
+{
+  "name": "@unsonet/ngx-summernote-directive",
+  "version": "0.1.0",
+  "originalPackage": "@summernote/summernote@0.8.12(modified)",
+  "dependencies": {
+    "summernote-cleaner": "github:DennisSuitters/summernote-cleaner#master"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=19.0.0 <22.0.0",
+    "@angular/core": ">=19.0.0 <22.0.0",
+    "summernote": "^0.9.1",
+    "@unsonet/jquery-importer": "workspace:*"
+  },
+  "sideEffects": false
+}
